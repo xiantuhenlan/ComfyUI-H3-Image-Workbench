@@ -10,7 +10,7 @@ Independent ComfyUI image workbench with separate P-H3 and MiniMax H3-IMAGE page
 - Registry package ID: `comfyui-h3-image-workbench`
 - English display name: `ComfyUI-H3-Image-Workbench`
 - Xiantu Launcher display name: `ComfyUI-H3-Image-Workbench（闲兔H3生图工作台）`
-- Release version: `0.1.1`
+- Release version: `0.1.5`
 
 ## Current status
 
@@ -93,4 +93,4 @@ H3-IMAGE 内置官方文生图和图生图流程。支持 4 至 20 MP 输出预�
 
 在 H3-IMAGE 页展开「H3-IMAGE 模型文件」可刷新和选择本地文件。需要 MiniMax-H3-Image 扩散模型和 VAE、MiniMax H3 文本编码器；启用提示词优化时还需要 Qwen3.5 或 Qwen3.8 扩写模型。需要提供 MiniMaxH3ImageConditioning 的 ComfyUI，已针对 0.45.2 做流程验证。模型请参照 [官方图生图工作流](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_minimax_h3_image_edit.json) 和 [官方文生图工作流](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_minimax_h3_image_t2i.json)。
 
-当前发布版本：`0.1.4`。完整仓库与更新清单地址见 `plugin_manifest.json`。
+当前发布版本：`0.1.5`。完整仓库与更新清单地址见 `plugin_manifest.json`。
